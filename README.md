@@ -11,6 +11,7 @@
 ## Part B: Determine the four thermodynamic states
 
 | State | Description | P (bar) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
+|---|---|---|---|
 | 1 | Sat. vapor, 5 °C | 3.731 | 366.52 | 1.5987 | 0.048235 |
 | 2s | Isentropic outlet, $x = 0.972$ (two-phase) | 13.023 | 388.59 | 1.5987 | – |
 | 2 | Actual outlet, superheated (≈ 53 °C) | 13.023 | 395.94 | – | – |
@@ -44,6 +45,7 @@ $$x_4 = \frac{269.85 - 206.51}{366.52 - 206.51} = 0.396 $$
 ## Part D: Evaluate the conversion
 
 | Quantity | R-134a | R-1234yf | Change |
+|---|---|---|---|
 | Evaporator pressure (bar) | 3.626 | 3.731 | +0.105 bar (+2.9%) |
 | Condenser pressure (bar) | 13.189 | 13.023 | −0.166 bar (−1.3%) |
 | Pressure ratio | 3.64 | 3.49 | −4.1% |
