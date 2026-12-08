@@ -1,26 +1,12 @@
-# MAE 2210: Automobile A/C, R-134a Baseline and Conversion to R-1234yf
-
-Solution to the portfolio project. Same evaporator capacity ($\dot Q_e = 6.50$ kW), $T_e = 5\,^\circ$C, $T_c = 50\,^\circ$C, $\eta_c = 0.75$.
-
-- Full write-up (PDF): [`docs/solution.pdf`](docs/solution.pdf), source in [`docs/solution.tex`](docs/solution.tex)
-- Property data: [`data/R1234yf_Property_Tables_MAE2210.xlsx`](data/R1234yf_Property_Tables_MAE2210.xlsx)
-- Reproduce the numbers: `pip install openpyxl` then `python src/calc.py` (or `make calc`)
-- Rebuild the PDF: `make pdf`
-
-> **Data source:** all R-1234yf values come from the supplied workbook (2025 ASHRAE Handbook saturation data; Chemours Opteon YF superheated data). Both 5 °C and 50 °C are tabulated directly, so no interpolation was needed for the saturation states.
-
-## Property values used
-
-| T (°C) | P_sat (bar) | v_g (m³/kg) | h_f (kJ/kg) | h_g (kJ/kg) | s_f (kJ/kg·K) | s_g (kJ/kg·K) |
-|---|---|---|---|---|---|---|
-| 5 | 3.73075 | 0.048235 | 206.51 | 366.52 | 1.0234 | 1.5987 |
-| 50 | 13.023 | 0.01318 | 269.85 | 391.98 | 1.2312 | 1.6092 |
+# MAE 2210: Automobile Air-Conditioning System
 
 ## Part A: Pressures
 
-$$P_1 = P_4 = 3.731 \text{ bar}, \qquad P_2 = P_3 = 13.023 \text{ bar}$$
+1. evaporator pressure at $\deg$ C; $$P_1 = P_4 = 3.731 \text{ bar}$$
 
-$$r_p = \frac{13.023}{3.731} = 3.49 \quad (\text{R-134a: } 3.64,\ -4.1\%)$$
+2. condenser pressure at 50 $\deg$ C; , $$P_2 = P_3 = 13.023 \text{ bar}$$
+
+3. $$r_p = \frac{13.023}{3.731} = 3.49 \quad (\text{R-134a: } 3.64, \quad \frac{3.49-3.64}{3.49}= -4.1\%)$$
 
 ## Part B: States
 
