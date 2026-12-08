@@ -10,8 +10,9 @@
 
 ## Part B: Determine the four thermodynamic states
 
+
 | State | Description | P (bar) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
-|---|---|---|---|
+|---|---|---|---|---|---|
 | 1 | Sat. vapor, 5 °C | 3.731 | 366.52 | 1.5987 | 0.048235 |
 | 2s | Isentropic outlet, $x = 0.972$ (two-phase) | 13.023 | 388.59 | 1.5987 | – |
 | 2 | Actual outlet, superheated (≈ 53 °C) | 13.023 | 395.94 | – | – |
