@@ -1,13 +1,5 @@
 # MAE 2210: Automobile A/C, R-134a Baseline and Conversion to R-1234yf
 
-Solution to the portfolio project. Same evaporator capacity ($\dot Q_e = 6.50$ kW), $T_e = 5\,^\circ$C, $T_c = 50\,^\circ$C, $\eta_c = 0.75$.
-
-- Full write-up (PDF): [`docs/solution.pdf`](docs/solution.pdf), source in [`docs/solution.tex`](docs/solution.tex)
-- Reproduce the numbers: `python src/calc.py` (or `make calc`)
-- Rebuild the PDF: `make pdf`
-
-> **Data source:** the course R-1234yf tables were not supplied, so values come from the Honeywell Genetron HFO-1234yf SI table (IIR reference), linearly interpolated to 5 °C. Swap in your course-table values in `src/calc.py` and `docs/solution.tex` if they differ.
-
 ## Part A: Pressures
 
 $$P_1 = 3.568 + \tfrac{1}{2}(3.807 - 3.568) = 3.688 \text{ bar}, \qquad P_2 = 12.794 \text{ bar}$$
